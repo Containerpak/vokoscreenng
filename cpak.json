@@ -4,7 +4,7 @@
   "name": "vokoscreenNG",
   "description": "Record the desktop, a window or a selected area with audio and camera support.",
   "version": "4.10.0",
-  "image": "ghcr.io/containerpak/vokoscreenng@sha256:986638b283f087038af089af16ea90cfaf28a9c5afa94d1b0f8b752fb7e56784",
+  "image": "ghcr.io/containerpak/vokoscreenng@sha256:5cc5a530b6d9be7d138b16c209894dfbf2748fd579b9ef8f3df7ec5cc7b283d6",
   "binaries": [
     "/usr/bin/vokoscreenNG"
   ],
